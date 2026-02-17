@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0f0f0f;
+  --color-bg-surface: #1a1a1a;
+  --color-bg-elevated: #222222;
+  --color-text-primary: #f0ece4;
+  --color-text-secondary: #a89b8c;
+  --color-text-muted: #6b5e4f;
+  --color-accent: #d4a55a;
+  --color-accent-green: #8bae84;
+  --color-accent-rose: #c58b70;
+  --color-border: #2a2a2a;
+  --color-border-light: #333333;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #333 #0f0f0f;
+}
+
+body {
+  background: #0f0f0f;
+  color: #f0ece4;
+}
+
+/* Code blocks */
+pre code {
+  font-size: 0.85rem !important;
+  line-height: 1.6 !important;
+}
+
+pre {
+  border-radius: 12px !important;
+  border: 1px solid #2a2a2a !important;
+  margin: 1rem 0 !important;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+/* Smooth section scroll offset */
+section[id] {
+  scroll-margin-top: 2rem;
+}
